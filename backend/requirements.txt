@@ -1,0 +1,26 @@
+# Smart Retail Pickup System — Backend Dependencies
+# Install with: pip install -r requirements.txt
+
+# --- Web Framework ---
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+
+# --- Database ---
+sqlalchemy==2.0.30
+psycopg2-binary==2.9.9        # PostgreSQL adapter
+alembic==1.13.1               # Database migrations
+
+# --- Auth ---
+python-jose[cryptography]==3.3.0   # JWT encoding/decoding
+passlib[bcrypt]==1.7.4             # Password hashing
+
+# --- Config ---
+pydantic-settings==2.2.1      # .env file support for Pydantic v2
+python-dotenv==1.0.1
+
+# --- Validation / Serialization ---
+pydantic==2.7.1
+
+# --- Utilities ---
+python-multipart==0.0.9       # Required for FastAPI form parsing
+httpx==0.27.0                 # Async HTTP client (testing / external calls)

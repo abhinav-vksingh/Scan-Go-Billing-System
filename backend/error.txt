@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "D:\Bennett University new\semester 4\Smart Retail Pickup & Queue-Free Store System\backend\audit_script.py", line 170, in run_audit
+    if detail["status"] != "Picked": raise Exception(f"Order state was not fully closed: {detail['status']}")
+Exception: Order state was not fully closed: picked
+
+❌ E2E AUDIT FAILED: Order state was not fully closed: picked

@@ -1,0 +1,6 @@
+"""
+alembic/script.py.mako — Template for auto-generated migration files.
+
+Alembic uses this Mako template to generate every new migration script.
+The placeholders are filled in by Alembic at generation time.
+"""
